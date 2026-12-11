@@ -1,8 +1,6 @@
 Sungerwdots
 
-# Proje Adı:
-
-Mini Katalog Projesi
+# Proje Adı:  Mini Katalog Projesi
 
 ## Proje Amacı:
 
