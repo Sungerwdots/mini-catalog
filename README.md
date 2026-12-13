@@ -1,27 +1,24 @@
 Sungerwdots
 
-# Proje Adı:  Mini Katalog Projesi
+# Project Name: Mini Catalog Project
 
-## Proje Amacı:
+## Project Purpose:
 
-Bu uygulamada TNC Group tarafından sağlanılan mobil uygulama geliştirme dersleri kapsamında bir örnek mini katalog alışveriş uygulaması tasarlanmıştır. Uygulama sırasıyla bir kullanıcının giriş yapması, kullanıcı isminin geliştirici tarafına atkarılması, WANTAPI kaynaklı ürün örneklerinin sergilenmesi ve her birinin detaylı açıklama mini ekranlarının sepete eklenmesi ve sepette ekle-çıkar-geri sayfaya dön-boş sepeti göster- gibi aksiyonların sergilenmesi amaçlanmıştır.
+This application is a sample mini catalog shopping app designed as part of the mobile application development course provided by TNC Group. It aims to demonstrate, in order: user login, passing the username to the developer side, displaying sample products sourced from WANTAPI, viewing a detail screen for each product and adding it to the cart, and cart actions such as adding and removing items, returning to the previous page and showing an empty cart.
 
-Projenin simülasyonu AndroidStudio ile Pixel9 cihazı üzerinden test edilip ekran görüntüleri "screenshots" klasöründe bulunmaktadır. 
+The project was tested in Android Studio on a Pixel 9 device emulator, and the screenshots can be found in the "screenshots" folder.
 
-### Proje Sürümleri:
+### Project Versions:
 
-Flutter: 3.50.1
-Dart: 3.14.0
-Emulator: 37.3.10.0
+- Flutter: 3.50.1
+- Dart: 3.14.0
+- Emulator: 37.3.10.0
 
-#### Çalıştırma Adımları:
+#### How to Run:
 
-Mini katalog dosyasındaki "executables" klasörü içerisinde bulunan apk'ları android telefonlarda kullanılabilmesi için sürümüne göre verilmiştir (apple için kullanılamaz -apple developer hesabım bulunmuyor). 
+The APKs in the "executables" folder of the Mini Catalog files are provided by version for use on Android phones. (They cannot be used on Apple devices, as I do not have an Apple Developer account.)
 
-#Uygulamayı AndroidStudio Pixel9 emülatörde veya uygun sürümlü android telefon içerisinde çalıştırdıktan sonra giriş bilgileri ekranına yönlendirecektir.
-
-#Gerekli bilgiler girildikten sonra mini katalog uygulaması alışveriş ekranıyla karşılaşılacaktır. Bu ekrandaki ürünlere tıklayarak ürün detaylarına dair bilgiler edinilebilir. Ürün inceleme ekranındayken ürünü sepete ekleyebilirsiniz.
-
-#Alışveriş ekranındaki sağ üst köşedeki sepet sembolüne tıklanırsa sepete yönlendirecek, sepet boşsa boş olduğuna dair bilgi verecek, sepete ürün eklenmişse varsayılan ödeme ekranına yönlendirecek checkout butonu görülecektir.
-
-#Son olarak ise sepetten ürün çıkarmak için eklenen ürünün sepet içerisinde hizasında bulunan (-) butonu ile sepetten çıkarılabilecektir.
+1. When you run the application on the Android Studio Pixel 9 emulator or on an Android phone with a compatible version, it takes you to the login screen.
+2. After entering the required information, you will see the shopping screen of the mini catalog app. You can tap the products on this screen to view their details. While on the product detail screen, you can add the product to your cart.
+3. Tapping the cart icon in the top right corner of the shopping screen takes you to the cart. If the cart is empty, a message tells you so. If products have been added, you will see a checkout button that leads to the default payment screen.
+4. Finally, to remove a product from the cart, use the (-) button next to that product in the cart.
